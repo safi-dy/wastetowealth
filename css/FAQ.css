@@ -1,0 +1,142 @@
+*, *::after, *::before {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: font-2;
+    src: url('../font/segoeui.ttf');
+}
+body {
+    font-family: font-2;
+    overflow: hidden;
+}
+.faq-h1 {
+    padding-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+.faq-h1 img {
+    width: 65px;
+}
+.FAQ{
+    background: rgb(202, 230, 211);
+    padding: 0 35px;
+    border-radius: 15px;
+    font-size: 22px;
+    height: 35px;
+    margin: 15px;
+    box-shadow: 0 0 10px rgba(23, 23, 37, 0.076);
+}
+.FAQ-content {
+    display: flex;
+    justify-content: center;
+}
+.box-faq{
+    background-color: rgb(170, 204, 224);
+    border-radius: 15px;
+    display: flex;
+    width: 85%;
+    height: 85vh;
+    padding: 35px 25px; 
+    box-shadow: 30px 20px 27px rgba(2, 105, 69, 0.106);
+}
+.ask-question {
+    width: 50%;
+    padding:15px 40px;
+}
+.question {
+    width: 55%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    height: 75vh;
+    padding: 55px 35px;
+    background: rgba(238, 251, 243, 0.653);
+    border-radius: 15px;
+}
+.faq-item {
+    background-color: rgb(85, 93, 93);
+    width: fit-content;
+    margin-bottom: 15px;
+    display: flex;
+    border-radius: 25px;
+    border-top-left-radius: 0px;
+    font-size: 17px;
+    padding: 7px;
+    color: #fff;
+}
+.faq-item p{
+    position: relative;
+    top: 4px;
+}
+.down {
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 100px;
+    position: relative;
+}
+.down img{
+    width: 22px;
+}
+.down button{
+    background: transparent;
+    border: none;
+}
+.reply {
+    background: rgb(255, 255, 255);
+    width: fit-content;
+    margin-bottom: 15px;
+    border-radius: 25px;
+    border-top-right-radius: 0px;
+    padding: 15px;
+    margin-left: 15rem;
+}
+.ask-question p{
+    text-align: center;
+}
+.ask-question input {
+    width: 100%;
+    height: 39px;
+    padding: 7px;
+    border-radius: 10px;
+    margin-top: 15px;
+    border: 2px rgb(211, 215, 214) solid;
+    outline: none;
+}
+#valider {
+    background-color: rgb(83, 83, 83);
+    border: none;
+    margin-top: 15px;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 15px;
+    box-shadow: 0 0 15px rgba(16, 19, 22, 0.137);
+}
+.ask-img {
+   margin-left: 45px;
+   width: 80%;
+}
+.ask-img img {
+    width: 100%;
+}
+.transparent {
+    display: none;
+}
+.opacity {
+    opacity: 42%;
+}
+.backofadd {
+    position: relative;
+    bottom:20rem;
+    padding: 15px;
+    width: fit-content;
+    background-color: rgb(59, 59, 59);
+    border-radius: 45px;
+    color: white;
+}
+.waiting {
+    color: rgb(0, 0, 0);
+    position: relative;
+    bottom:18rem;
+}

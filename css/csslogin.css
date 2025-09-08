@@ -1,0 +1,173 @@
+*,*::after,*,*::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: font-1;
+    src: url('../font/tahoma.ttf');
+}
+
+@font-face {
+    font-family: font-2;
+    src: url('../font/segoeui.ttf');
+}
+@font-face {
+    font-family: font-3;
+    src: url('../font/seguisb.ttf');
+}
+
+.dark-body{
+    background-color: #15191b ;
+    color: #fff;
+    .formulaire-login h1 {
+        color: #fff;
+    }
+    #notHaveAaccount{
+        color: #fff;
+    }
+    .remember-forget-password a{
+        color: #fff;
+    }
+    .formulaire-login input[type="text"],input[type="email"],input[type="password"] {
+        background: #15191b;
+        color: #fff;
+    }
+}
+
+#darkModeLogin{
+    display:none;
+}
+
+body{
+    background:url("../images/back.png") ;
+}
+
+.pagelogin {
+    display: flex;
+    position: relative;
+    top: 2.1rem;
+    border-radius: 10px;
+    left: 6rem;
+    height: 90vh;
+    width: 85%;
+    font-family: font-2;
+    box-shadow: 0 0 54px rgba(0, 0, 0, 0.326);
+}
+.otherside {
+    width: 52%;
+    background:none;
+}
+.formulaire-login{
+    width: 52%;
+    height: 89vh;
+    backdrop-filter: blur(9px);
+}
+.formulaire-login form{
+    display: flex;
+    flex-direction: column;
+    padding: 0 4.5rem;
+    margin-top: 2%;
+}
+
+.formulaire-login h1{
+    color: #201d1d;
+    font-size:3rem;
+    text-align: center;
+    margin-bottom: 38px;
+    margin-top: 3.5rem;
+    font-family: font-1;
+}
+.formulaire-login p{
+    font-size: 1em;
+    text-align: center;
+}
+.close-formulaire-login{
+    color:rgb(0, 0, 0);
+    font-size: 1.5em;
+    font-weight: bold;
+    position: relative;
+    left: 31rem;
+    top: 2rem;
+    text-decoration: none;
+    padding:1px 12px;
+    padding-bottom: 5px;
+    border-radius: 10px;
+}
+.close-formulaire-login:hover{
+    background-color: rgb(249, 231, 95);
+    color: #fff;
+}
+.formulaire-login p a{
+    margin-left:1%;
+    color:rgb(23, 91, 168);
+}
+.formulaire-login form input[type="email"] ,input[type="password"]{
+    margin-top:6%;
+    border-radius:10px;
+    font-size: 0.9em;
+    padding-left: 15px;
+    height:45px;
+    outline: none;
+    border:solid 1px rgb(158, 152, 152);
+}
+.formulaire-login input[type="email"]:focus{
+    border: 1px rgb(121, 194, 84) solid;
+    box-shadow: 0 0 4px rgb(121, 194, 84);
+} 
+.formulaire-login input[type="password"]:focus{
+    border: 1px rgb(121, 194, 84) solid;
+    box-shadow: 0 0 4px rgb(121, 194, 84);
+}
+.btn-connexion{
+    font-size: 1.2em;
+    width: 100%;
+    height:45px;
+    margin-top:7%;
+    border-radius: 10px;
+    transform:scale(.96);
+    color:white;
+    background: rgb(63, 174, 214);
+    border:none;
+    margin-top: 30px;
+}
+.btn-connexion:hover{
+    transform: scale(.97);
+    background: rgb(33, 155, 207);
+    
+}
+.btn-connexion:active{
+    transform: scale(.96);
+}
+.remember-forget-password{
+    position:relative;
+    margin-top: 5%;
+    margin-left: 3%;
+}
+.remember-forget-password input{
+    margin-right:6px;
+}
+.remember-forget-password a{
+    margin-left:27%;
+    font-family: font-3;
+    font-size: 15px;
+    color:rgb(0, 0, 0);
+    text-align: right;
+}
+.nothaveanaccount {
+    margin-top: 2rem;
+}
+.nothaveanaccount p{
+    text-align: end;
+    font-size: 15px;
+}
+#notHaveAaccount{
+    color: black;
+    font-family: font-3;
+    font-size: 16px;
+}
+
+
+
+
+
